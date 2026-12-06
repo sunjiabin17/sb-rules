@@ -1,0 +1,15 @@
+{
+    "version": 3,
+    "rules": [
+        {
+            "domain_keyword": [
+                "tecorigin"
+            ]
+        },
+        {
+            "ip_cidr": [
+                "192.167.252.41/32"
+            ]
+        }
+    ]
+}
